@@ -1,57 +1,37 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="zzxiang007 的名牌" width="100%">
+  <img src="assets/banner.svg" alt="zzxiang007" width="100%">
 </p>
 
-<p align="center">
-  <b>你好，我是 zzxiang007。</b><br>
-  不写宏大叙事，只写自己每天会打开的工具。
-</p>
+## 关于
 
-## 名片
+前端 / 移动端开发者，喜欢写界面，也喜欢写顺手的工具。
 
-<table>
-  <tr><td><b>名字</b></td><td>zzxiang007</td></tr>
-  <tr><td><b>身份</b></td><td>前端 / 移动端开发，一个人走完全流程</td></tr>
-  <tr><td><b>武器</b></td><td>TypeScript · Vue 3 · Electron · Flutter · Dart · Kotlin</td></tr>
-  <tr><td><b>出没</b></td><td>GitHub since 2014</td></tr>
-  <tr><td><b>作品</b></td><td><a href="https://github.com/zzxiang007/GitGUI">GitGUI</a> · <a href="https://github.com/zzxiang007/RoadBook">找轨迹 RoadBook</a></td></tr>
-</table>
+习惯把一件东西从想法做到能日常使用：交互、实现、打包发布，通常一个人走完。比起追热点，更愿意把认准的东西做完整、做扎实 —— 界面要干净好用，工具要把事办对。
 
-## 几个改不掉的怪癖
-
-- 界面必须**浅色明亮** —— 深色模式看久了眼睛真的会疼。
-- 间距只用 **4 / 8 / 16 / 24 / 32 / 48 / 64**，多一个数我浑身难受。
-- 一个模块只用一个容器背景，间距统一 —— 不要全屏共用一张底板。
-- hover / active / focus / loading / 空态 / 错误态，少一个都不算做完。
-- **能自己写的就不将就**：SourceTree 太复杂、Fork 没有中文 → 有了 GitGUI；进山要路线、还要离线能走 → 有了 找轨迹。
-- 对「现代简洁大气」六个字免疫。
-
-## 在做的两件事
+## 在做的项目
 
 ### GitGUI · 轻量级 Git 客户端
 
-给 Windows 10 / 11 的全中文浅色 Git 客户端：只留高频操作（暂存提交、历史与分支图、文件追溯、分支对比与同步），自动拉取、提交前检查、冲突解决全放后台。
+面向 Windows 10 / 11 的全中文浅色 Git 客户端。只保留高频操作 —— 暂存提交、历史与分支图、文件追溯、分支对比与同步；自动拉取、提交前检查、冲突处理都放在后台，界面直接调用本机 Git。
 
 <p align="center">
   <img src="assets/gitgui-changes.png" width="49%" alt="GitGUI 变更页">
   <img src="assets/gitgui-history.png" width="49%" alt="GitGUI 历史页">
 </p>
 
-**Electron 33 + Vue 3 + TypeScript** ｜ [看源码 →](https://github.com/zzxiang007/GitGUI)
+`Electron 33` · `Vue 3` · `TypeScript` ｜ [查看源码 →](https://github.com/zzxiang007/GitGUI)
 
 ### 找轨迹 RoadBook · 徒步与登山轨迹工具
 
-进山用的 Android 轨迹工具：**找路线 → 判断路线 → 离线带走 → 按轨迹走完**。
+围绕「一条轨迹」设计的 Android 应用：**找路线 → 判断路线 → 离线带走 → 按轨迹走完**。轨迹、底图瓦片、等高线与天气快照都可离线带走（最多 300 条），进山没信号也能看、能走。
 
 <p align="center">
   <img src="assets/roadbook-logo.png" width="80" alt="找轨迹 Logo">
 </p>
 
-轨迹、底图瓦片、等高线、天气快照都能离线带走（最多 300 条），进山没信号也能看、能走。
+`Flutter` · `Dart` · `Kotlin` · `Android 14+` ｜ [查看源码 →](https://github.com/zzxiang007/RoadBook) ｜ [下载 APK →](https://github.com/zzxiang007/RoadBook/releases/latest)
 
-**Flutter + Kotlin** · Android 14+ ｜ [看源码 →](https://github.com/zzxiang007/RoadBook) ｜ [下载 APK →](https://github.com/zzxiang007/RoadBook/releases/latest)
-
-## 技能点
+## 技术栈
 
 <p align="center">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
@@ -72,11 +52,5 @@
 ---
 
 <p align="center">
-  <sub>工具不必喧哗，顺手、好看、可靠就够了。</sub>
-</p>
-
-<p align="center">
-  <a href="https://github.com/zzxiang007">
-    <img src="https://img.shields.io/badge/GitHub-zzxiang007-1D1D1F?style=flat-square&logo=github&logoColor=white" alt="GitHub">
-  </a>
+  <sub>有问题或想法，欢迎在对应仓库提 Issue。</sub>
 </p>
